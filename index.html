@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divija Diwan</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="./index.html">Divija Diwan</a>
+        </div>
+        <div class="nav-links">
+            <a href="https://drive.google.com/file/d/14VtohC43yxf7T7zJMVLnowdc2X31D74U/view?usp=sharing" target="_blank">Resume</a>
+            <a href="./about.html">About</a>
+        </div>
+    </nav>
+
+    <main class="gallery-container">
+        <div class="gallery-grid">
+            <div class="gallery-item" data-project="screenprint">
+                <img src="./assets/screenprint.jpeg" alt="Screen Print" class="main-image">
+                <div class="hover-images">
+                    <img src="./assets/screenprinthover1.jpeg" alt="Screen Print Hover 1">
+                    <img src="./assets/screenprinthover2.jpeg" alt="Screen Print Hover 2">
+                    <img src="./assets/screenprinthover3.jpeg" alt="Screen Print Hover 3">
+                </div>
+            </div>
+            <div class="gallery-item" data-project="reliefprint">
+                <img src="./assets/reliefprint.jpeg" alt="Relief Print" class="main-image">
+                <div class="hover-images">
+                    <img src="./assets/reliefprinthover1.jpeg" alt="Relief Print Hover 1">
+                    <img src="./assets/reliefprinthover2.jpeg" alt="Relief Print Hover 2">
+                </div>
+            </div>
+            <div class="gallery-item clickable" data-project="filter">
+                <a href="https://editor.p5js.org/diwad735/full/HdV11e_JC" target="_blank">
+                    <img src="./assets/filter.png" alt="Filter" class="main-image">
+                </a>
+                <span class="click-text">Click Here</span>
+            </div>
+            <div class="gallery-item clickable" data-project="optical">
+                <a href="https://editor.p5js.org/diwad735/full/MyClBfRIE" target="_blank">
+                    <img src="./assets/optical.png" alt="Optical" class="main-image">
+                </a>
+                <span class="click-text">Click Here</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
