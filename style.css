@@ -64,6 +64,7 @@ body {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 3rem;
+    row-gap: 5rem;
 }
 
 .gallery-item {
@@ -125,15 +126,82 @@ body {
     opacity: 1;
 }
 
+.gallery-item .hover-hint {
+    position: absolute;
+    top: -2rem;
+    left: 0;
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: #673AB6;
+    font-family: 'Afacad', sans-serif;
+}
+
+.gallery-item:nth-child(even) .hover-hint {
+    left: auto;
+    right: 0;
+}
+
+.gallery-item .project-name {
+    position: absolute;
+    bottom: -2rem;
+    left: 0;
+    width: 350px;
+    max-width: 350px;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #673AB6;
+    font-family: 'Afacad', sans-serif;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.gallery-item:nth-child(even) .project-name {
+    left: auto;
+    right: 0;
+}
+
+.gallery-item .project-description {
+    position: absolute;
+    top: calc(100% + 1rem);
+    left: 0;
+    width: 350px;
+    max-width: 350px;
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: #673AB6;
+    font-family: 'Afacad', sans-serif;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    white-space: normal;
+    line-height: 1.4;
+}
+
+.gallery-item:nth-child(even) .project-description {
+    left: auto;
+    right: 0;
+}
+
+.gallery-item:hover .project-name {
+    opacity: 0;
+}
+
+.gallery-item:hover .project-description {
+    opacity: 1;
+}
+
 /* Clickable gallery items */
 .gallery-item.clickable {
     position: relative;
+    min-height: auto;
 }
 
 .gallery-item.clickable a {
     display: block;
+    max-width: 350px;
     width: 100%;
-    height: 100%;
     position: relative;
 }
 
